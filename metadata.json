@@ -1,0 +1,6 @@
+{
+  "name": "Floodlight Cricket 3D",
+  "description": "A playable 3D oval stadium cricket game with AI bowling variations, behind-the-batter and broadcast cameras, Quick Match and Super Over modes, and synthesized Web Audio sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
